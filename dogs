@@ -1,44 +1,82 @@
 [
   {
     "id": 1,
-    "nombre": "Max",
-    "raza": "Golden Retriever",
-    "imagen": "https://images.dog.ceo/breeds/retriever-golden/n02099601_6331.jpg"
+    "name": "Luna",
+    "breed": "Golden Retriever",
+    "age": 3,
+    "description": "Cariñosa, tranquila y muy sociable.",
+    "image": "images/luna.jpg"
   },
   {
     "id": 2,
-    "nombre": "Luna",
-    "raza": "Kelpie",
-    "imagen": "https://images.dog.ceo/breeds/kelpie/n02105412_1973.jpg"
+    "name": "Max",
+    "breed": "Labrador Retriever",
+    "age": 5,
+    "description": "Muy juguetón y siempre preparado para salir a pasear.",
+    "image": "images/max.jpg"
   },
   {
     "id": 3,
-    "nombre": "Rocky",
-    "raza": "Norfolk Terrier",
-    "imagen": "https://images.dog.ceo/breeds/terrier-norfolk/n02094114_3920.jpg"
+    "name": "Nala",
+    "breed": "Border Collie",
+    "age": 2,
+    "description": "Inteligente, activa y aprende muy rápido.",
+    "image": "images/nala.jpg"
   },
   {
     "id": 4,
-    "nombre": "Nina",
-    "raza": "Shih Tzu",
-    "imagen": "https://images.dog.ceo/breeds/shihtzu/n02086240_6882.jpg"
+    "name": "Toby",
+    "breed": "Beagle",
+    "age": 4,
+    "description": "Curioso, alegre y con muchísima energía.",
+    "image": "images/toby.jpg"
   },
   {
     "id": 5,
-    "nombre": "Toby",
-    "raza": "Komondor",
-    "imagen": "https://images.dog.ceo/breeds/komondor/n02105505_3744.jpg"
+    "name": "Kira",
+    "breed": "Shiba Inu",
+    "age": 3,
+    "description": "Independiente, observadora y muy fiel.",
+    "image": "images/kira.jpg"
   },
   {
     "id": 6,
-    "nombre": "Canela",
-    "raza": "Lakeland Terrier",
-    "imagen": "https://images.dog.ceo/breeds/terrier-lakeland/n02095570_2872.jpg"
+    "name": "Rocky",
+    "breed": "Boxer",
+    "age": 6,
+    "description": "Enérgico, protector y muy cariñoso con su familia.",
+    "image": "images/rocky.jpg"
   },
   {
     "id": 7,
-    "nombre": "Bruno",
-    "raza": "Entlebucher",
-    "imagen": "https://images.dog.ceo/breeds/entlebucher/n02108000_2457.jpg"
+    "name": "Coco",
+    "breed": "Pomerania",
+    "age": 2,
+    "description": "Pequeño, simpático y con mucha personalidad.",
+    "image": "images/coco.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Milo",
+    "breed": "Cocker Spaniel",
+    "age": 4,
+    "description": "Dulce, sociable y siempre buscando compañía.",
+    "image": "images/milo.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Lola",
+    "breed": "French Bulldog",
+    "age": 5,
+    "description": "Tranquila, divertida y amante de las siestas.",
+    "image": "images/lola.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Bruno",
+    "breed": "German Shepherd",
+    "age": 6,
+    "description": "Leal, atento y muy protector.",
+    "image": "images/bruno.jpg"
   }
 ]
